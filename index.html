@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web-kamera orqali rasmga olish</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Kameradan Rasm Olish</h1>
+<button id="start-camera-btn">Kamerani ochish</button>
+<div class="camera-wrapper">
+    <video id="video" autoplay playsinline></video>
+    <button id="close-btn" title="Kamerani yopish">&times;</button>
+    <button id="capture-btn" title="Suratga olish"></button>
+</div>
+<canvas id="canvas" style="display: none;"></canvas>
+<script src="script.js"></script>
+</body>
+</html>
